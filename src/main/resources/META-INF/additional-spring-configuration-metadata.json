@@ -1,0 +1,23 @@
+{
+  "properties": [
+    {
+      "name": "mqtt.broker",
+      "type": "java.lang.String",
+      "description": "Description for mqtt.broker."
+    },
+    {
+      "name": "mqtt.client-id",
+      "type": "java.lang.String",
+      "description": "Description for mqtt.client-id."
+    },
+    {
+      "name": "mqtt.topic",
+      "type": "java.lang.String",
+      "description": "Description for mqtt.topic."
+    },
+    {
+      "name": "mqtt.topic.publish",
+      "type": "java.lang.String",
+      "description": "Description for mqtt.topic.publish."
+    }
+  ] }
